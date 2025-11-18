@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Messages</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <% messages.forEach((message, index) => { %>
+    <div class="message-block">
+      <%- include('message', { message: message }) %>
+
+      <a href="/details/<%= index %>">More details</a>
+
+      <form method="POST" action="/delete/<%= index %>" style="display: inline">
+        <button type="submit" onclick="return confirm('Delete this message?')">
+          Delete
+        </button>
+      </form>
+    </div>
+    <% }) %>
+
+    <a class="details" href="/new">Add a New Message</a>
+  </body>
+</html>

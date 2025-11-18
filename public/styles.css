@@ -1,0 +1,26 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f9f9f9;
+  padding: 2rem;
+  color: #333;
+}
+
+.message {
+  border-bottom: 1px solid #ccc;
+  padding: 1rem 0;
+}
+
+a {
+  color: #007bff;
+  text-decoration: none;
+}
+.details {
+  margin-top: 50px;
+
+  padding: 8px;
+  background-color: #007bff;
+  color: white;
+  border-radius: 20px;
+  display: inline-block; /* or block */
+  position: relative;
+}
